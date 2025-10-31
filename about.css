@@ -1,0 +1,66 @@
+/* This class is applied to the containing div <div class="nav"> and is used to set the background color and height of the navbar */
+.nav {
+    background: rgb(119, 203, 241);
+    height: 60px; /* set same as height & line-height below */
+  }
+  
+  /* This rule centers the nav items verticaly in the bar with the height and line height properties. Spacing between the nav items is controlled by setting right and left padding.  */
+  .nav li {
+    display: inline-block;
+    list-style: none;
+    height: 60px; /* should be the same as line-height */
+    line-height: 60px; /* should be the same as height */
+    padding: 0 40px; /* "0" sets top and bottom padding to none */
+  }
+  
+  /* :hover allows you change the background color of the nav items when you mouse over them. Play around with the transition value to change the speed of the hover transition. */
+  .nav li:hover {
+    background: rgb(243, 39, 39);
+    transition: background .3s;
+  }
+  
+  /* This rule is applied to the link <a> tag. It lets you turn off the link underline and set the link text color. */
+  .nav-link {
+    color: rgb(10, 10, 10);
+    text-decoration: none;
+  }
+  .text-container {
+	display: flex;
+	flex-direction:column;
+	align-items: center;
+	padding-top: 0PX;
+		text-align: center;
+}
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+  }
+  /*LOGIN btn*/
+  button {
+	display: block;
+	margin: auto;
+	width: 100px;
+	height: 40px;
+  }
+.button {
+	color: black;
+	background: #00a0ff;
+	padding: 15px;
+	border-radius: 20px;
+	text-decoration: none;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	border: 5px solid transparent;
+	border-bottom-color: rgba(0,0,0,0.35);
+	transition: all .2s;
+	margin-bottom: 20px;
+	text-align: center;
+  }
+/* Styling for the  button when hovering over it */
+.button:hover {
+	text-shadow: 0px 0px 5px rgb(253, 250, 149);
+	box-shadow: 0px 5px 40px -10px rgba(0, 0, 0, 1);
+	background: #ffff00;
+  }

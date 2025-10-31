@@ -1,0 +1,50 @@
+<body style="background-image:url(conbg.webp);background-size: cover;"></body>
+<link rel="stylesheet" href="./booking.css">
+    <h1>Book Online Now</h1>
+    <p>Please fill out this form with the required information</p>
+    <form action="last.html">
+      
+      <fieldset>
+        <label>First Name 
+          <input type="text" name="firstname" required /></label>
+        <label>Last Name 
+        <input type="text" name="lastname" required />
+        </label>
+        <label>Email
+        <input type="email" name="email" required />
+        </label>
+        <label>Phone Number 
+        <input type="text" name="phone" required />
+        </label>
+        <label>Enter Your Verification id 
+        <input type="text" name="verification id" required />
+        <select name="verification id">
+            <option value="">(select one)</option>
+            <option value="1">Aadhar Number</option>
+            <option value="2">Pan Card Number</option>
+            <option value="3">Driving License</option>
+            <option value="4">Passport Number</option>
+          </select>
+         </label>
+        <label>Check-in Date
+        <input type="date" name="check-in-date" required />
+        </label>
+        <label>Check-out Date
+        <input type="date" name="check-out-date" required />
+        </label>
+         </fieldset>
+      <fieldset>
+        <label>payment mode</label>
+        <select name="payment">
+            <option value="">(select one)</option>
+            <option value="1">Online Transaction</option>
+            <option value="2">Debit Card</option>
+            <option value="3">Credit Card</option>
+            <option value="4">Insurance</option>
+          </select>
+         </label>
+      </fieldset>
+      <input type="submit">
+    </form>
+  </body>
+  

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Feedback Form</title>
+<link rel="stylesheet" href="./ff1.css">
+    <style>
+      </style>
+</head>
+<body>
+    <div class="container">
+        <form id="survey-form" action="">
+            <img class="logo" src="./logo.jpg" alt="feedback" Logo">
+            <h1 id="title">FEEDBACK FORM</h1>
+            <p id="description">Help us create a better experience for you.</p>
+            <hr>
+            <h3>USER INFORMATION</h3>
+            <p>Name <input id="name-label" for="name" type="text" name="name" required placeholder="kavya"></p>
+            <p>Email <input type="email" name="email" id="email-label" for="email" placeholder="kavya@gmail.com"></p>
+            <p>Age (optional) <input type="number" name="age" id="number-label" for="number" placeholder="28" min="18" max="150"></p>
+            <hr>
+            <h3>USER FEEDBACK</h3>
+            <p>Please Select Your Service
+                <select name="services" id="dropdown" required>
+                    <option value="">Select Your service</option>
+                    <option value="spa and salon">Spa and Salon</option>
+                    <option value="nourishment">Nourishment</option>
+                    <option value="escort">Escort</option>
+                    <option value="episode">Episode</option>
+                </select>
+            </p>
+            <p>Is this your first experince to our services?</p>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Yes">Yes
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="I am not sure">I am not sure
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="No">No
+            </label>
+            <br>
+            <p>Would you recommend our service to a friend?</p>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="definitely">Definitely!
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="maybe">Maybe
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="no">No, I had a bad experience.
+            </label>
+            <br>
+            <p>Were you able to find what you needed ?</p>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Yes">Yes
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Mostly">Mostly
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="No">No
+            </label>
+            <br>
+            <p>Did you find any problem while experiencing our services?</p>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Yes">Yes
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Somewhat">Somewhat
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="No">No
+            </label>
+            <br>
+            <p>What is the likelihood that you will return to our service?</p>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Satisfied">Satisfied
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Average">Average
+            </label>
+            <br>
+            <label>
+                <input class="radio" type="radio" name="user-recommend" value="Dissatisfied">Dissatisfied
+            </label>
+            <p>Please tell us about your experience. The more details you share, the better.</p>
+            <textarea name="feedback" id="feedback" cols="30" rows="8" placeholder="Let us know about your experience here.."></textarea>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
